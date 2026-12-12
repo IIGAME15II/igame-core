@@ -1,12 +1,25 @@
 {
-    "version":  "10.8.1",
-    "minEngineVersion":  "10.8.1",
-    "releasedAt":  "2026-12-12T21:56:59Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.1/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.1/IGAME_Core_Setup.exe",
-    "notes":  "تحديث IGAME Core v10.8.1: عرض الحرارة والاستخدام معاً للمعالج والكرت، تبسيط لغة الواجهة بالكامل، وتتبع حي لحالة المستخدمين.",
-    "notesEn":  "IGAME Core v10.8.1: Dual temp \u0026 usage display for CPU \u0026 GPU, cleaner gamer terminology, and live presence analytics.",
+    "version":  "10.8.2",
+    "minEngineVersion":  "10.8.2",
+    "releasedAt":  "2026-12-12T22:05:11Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.2/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.2/IGAME_Core_Setup.exe",
+    "notes":  "تحديث IGAME Core v10.8.2: إصلاح حرارة كرت الشاشة وتبسيط عرض الحرارة والاستخدام وتحديث سجل المستخدمين.",
+    "notesEn":  "IGAME Core v10.8.2: Fixed GPU temperature readout, clean numeric telemetry pills, and updated user database.",
     "history":  [
+                    {
+                        "version":  "10.8.2",
+                        "notesAr":  [
+                                        "إصلاح قراءة درجة حرارة كرت الشاشة (NVIDIA RTX) مع التعريفات الجديدة",
+                                        "تبسيط عرض الحرارة والاستخدام في الرئيسية لتظهر الأرقام فقط (% و °C) بدون كلمات زائدة",
+                                        "تحديث سجل قاعدة البيانات لعرض حالة الأشخاص: متصل / غير متصل / قام بالتحميل"
+                                    ],
+                        "notesEn":  [
+                                        "Fixed NVIDIA GPU decimal temperature parsing on latest drivers",
+                                        "Cleaned Live Temps \u0026 Usage pills to display pure numbers (% and °C)",
+                                        "Updated admin user database with Connected / Offline / Downloaded statuses"
+                                    ]
+                    },
                     {
                         "version":  "10.8.1",
                         "notesAr":  [
