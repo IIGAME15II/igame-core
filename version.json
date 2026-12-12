@@ -1,13 +1,25 @@
 {
-    "version":  "10.8.3",
-    "minEngineVersion":  "10.8.3",
-    "releasedAt":  "2026-12-12T22:12:30Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.3/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.3/IGAME_Core_Setup.exe",
-    "changelog":  "• تحسين شامل وكامل للغة العربية في كل أقسام البرنامج لتكون سهلة وطبيعية بدون أي مصطلحات معقدة\n• إزالة كلمة (وزنية/وزنيات) من البرنامج بالكامل واستبدالها بـ (تعديل/تعديلات)\n• ضمان ظهور تفاصيل التغييرات كاملة في نافذة التحديث لكل الإصدارات",
-    "notes":  "• تحسين شامل وكامل للغة العربية في كل أقسام البرنامج لتكون سهلة وطبيعية بدون أي مصطلحات معقدة\n• إزالة كلمة (وزنية/وزنيات) من البرنامج بالكامل واستبدالها بـ (تعديل/تعديلات)\n• ضمان ظهور تفاصيل التغييرات كاملة في نافذة التحديث لكل الإصدارات",
-    "notesEn":  "IGAME Core v10.8.3: Complete Arabic language polish and guaranteed changelog display.",
+    "version":  "10.8.4",
+    "minEngineVersion":  "10.8.4",
+    "releasedAt":  "2026-12-12T22:34:21Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.4/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.4/IGAME_Core_Setup.exe",
+    "changelog":  "• تفعيل الربط السحابي السريع لاستقبال تقييمات واقتراحات المستخدمين\n• تحسينات في الاستقرار وسرعة استجابة الواجهة ومراقبة الحرارة",
+    "notes":  "• تفعيل الربط السحابي السريع لاستقبال تقييمات واقتراحات المستخدمين\n• تحسينات في الاستقرار وسرعة استجابة الواجهة ومراقبة الحرارة",
+    "notesEn":  "IGAME Core v10.8.4: Cloud feedback delivery and stability improvements.",
     "history":  [
+                    {
+                        "version":  "10.8.4",
+                        "notes":  "• تفعيل الربط السحابي السريع لاستقبال تقييمات واقتراحات المستخدمين\n• تحسينات في الاستقرار وسرعة استجابة الواجهة ومراقبة الحرارة",
+                        "notesAr":  [
+                                        "• تفعيل الربط السحابي السريع لاستقبال تقييمات واقتراحات المستخدمين",
+                                        "• تحسينات في الاستقرار وسرعة استجابة الواجهة ومراقبة الحرارة"
+                                    ],
+                        "notesEn":  [
+                                        "Enabled cloud feedback \u0026 ratings delivery",
+                                        "Stability and live hardware monitoring improvements"
+                                    ]
+                    },
                     {
                         "version":  "10.8.3",
                         "notes":  "• تحسين شامل وكامل للغة العربية في كل أقسام البرنامج لتكون سهلة وطبيعية بدون أي مصطلحات معقدة\n• إزالة كلمة (وزنية/وزنيات) من البرنامج بالكامل واستبدالها بـ (تعديل/تعديلات)\n• ضمان ظهور تفاصيل التغييرات كاملة في نافذة التحديث لكل الإصدارات",
