@@ -1,13 +1,27 @@
 {
-    "version":  "10.8.2",
-    "minEngineVersion":  "10.8.2",
-    "releasedAt":  "2026-12-12T22:05:11Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.2/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.2/IGAME_Core_Setup.exe",
-    "changelog":  "• إصلاح قراءة درجة حرارة كرت الشاشة (NVIDIA RTX) مع التعريفات الجديدة\n• تبسيط عرض الحرارة والاستخدام في الرئيسية لتظهر الأرقام فقط (% و °C) بدون كلمات زائدة\n• تحديث سجل قاعدة البيانات لعرض حالة الأشخاص: متصل / غير متصل / قام بالتحميل",
-    "notes":  "تحديث IGAME Core v10.8.2: إصلاح حرارة كرت الشاشة وتبسيط عرض الحرارة والاستخدام وتحديث سجل المستخدمين.",
-    "notesEn":  "IGAME Core v10.8.2: Fixed GPU temperature readout, clean numeric telemetry pills, and updated user database.",
+    "version":  "10.8.3",
+    "minEngineVersion":  "10.8.3",
+    "releasedAt":  "2026-12-12T22:12:30Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.3/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.3/IGAME_Core_Setup.exe",
+    "changelog":  "• تحسين شامل وكامل للغة العربية في كل أقسام البرنامج لتكون سهلة وطبيعية بدون أي مصطلحات معقدة\n• إزالة كلمة (وزنية/وزنيات) من البرنامج بالكامل واستبدالها بـ (تعديل/تعديلات)\n• ضمان ظهور تفاصيل التغييرات كاملة في نافذة التحديث لكل الإصدارات",
+    "notes":  "• تحسين شامل وكامل للغة العربية في كل أقسام البرنامج لتكون سهلة وطبيعية بدون أي مصطلحات معقدة\n• إزالة كلمة (وزنية/وزنيات) من البرنامج بالكامل واستبدالها بـ (تعديل/تعديلات)\n• ضمان ظهور تفاصيل التغييرات كاملة في نافذة التحديث لكل الإصدارات",
+    "notesEn":  "IGAME Core v10.8.3: Complete Arabic language polish and guaranteed changelog display.",
     "history":  [
+                    {
+                        "version":  "10.8.3",
+                        "notes":  "• تحسين شامل وكامل للغة العربية في كل أقسام البرنامج لتكون سهلة وطبيعية بدون أي مصطلحات معقدة\n• إزالة كلمة (وزنية/وزنيات) من البرنامج بالكامل واستبدالها بـ (تعديل/تعديلات)\n• ضمان ظهور تفاصيل التغييرات كاملة في نافذة التحديث لكل الإصدارات",
+                        "notesAr":  [
+                                        "• تحسين شامل وكامل للغة العربية في كل أقسام البرنامج لتكون سهلة وطبيعية بدون أي مصطلحات معقدة",
+                                        "• إزالة كلمة (وزنية/وزنيات) من البرنامج بالكامل واستبدالها بـ (تعديل/تعديلات)",
+                                        "• ضمان ظهور تفاصيل التغييرات كاملة في نافذة التحديث لكل الإصدارات"
+                                    ],
+                        "notesEn":  [
+                                        "Full Arabic \u0026 English language overhaul for clean, natural gamer phrasing",
+                                        "Replaced all \u0027Wazniyah\u0027 phrasing with clear \u0027Tweak/Adjustment\u0027 wording",
+                                        "Ensured full changelog notes always appear in the update window"
+                                    ]
+                    },
                     {
                         "version":  "10.8.2",
                         "notes":  "• إصلاح قراءة درجة حرارة كرت الشاشة (NVIDIA RTX) مع التعريفات الجديدة\n• تبسيط عرض الحرارة والاستخدام في الرئيسية لتظهر الأرقام فقط (% و °C) بدون كلمات زائدة\n• تحديث سجل قاعدة البيانات لعرض حالة الأشخاص: متصل / غير متصل / قام بالتحميل",
