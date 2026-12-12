@@ -1,12 +1,25 @@
 {
-    "version":  "10.8.0",
-    "minEngineVersion":  "10.8.0",
-    "releasedAt":  "2026-12-12T21:45:30Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.0/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.0/IGAME_Core_Setup.exe",
-    "notes":  "تحديث IGAME Core v10.8.0: لهجة قيمنق طبيعية، صفحة التعليمات والدليل، تقوية شاملة للحماية، ونظام تقييم وإحصائيات الاستخدام.",
-    "notesEn":  "IGAME Core v10.8.0: Natural gamer Arabic, Quick-Start Guide, security hardening, and user feedback \u0026 anonymous analytics.",
+    "version":  "10.8.1",
+    "minEngineVersion":  "10.8.1",
+    "releasedAt":  "2026-12-12T21:56:59Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.1/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.1/IGAME_Core_Setup.exe",
+    "notes":  "تحديث IGAME Core v10.8.1: عرض الحرارة والاستخدام معاً للمعالج والكرت، تبسيط لغة الواجهة بالكامل، وتتبع حي لحالة المستخدمين.",
+    "notesEn":  "IGAME Core v10.8.1: Dual temp \u0026 usage display for CPU \u0026 GPU, cleaner gamer terminology, and live presence analytics.",
     "history":  [
+                    {
+                        "version":  "10.8.1",
+                        "notesAr":  [
+                                        "عرض الحرارة (°C) ونسبة الاستخدام (%) معاً لكل من المعالج (CPU) وكرت الشاشة (GPU) في الصفحة الرئيسية",
+                                        "تحسين وتبسيط جميع مصطلحات الواجهة بالعربي والإنجليزي (مثل: فحص الماوس واليد بدل محرك التشخيص)",
+                                        "تطوير نظام التتبع الحي لحالة المستخدمين (شغال الآن / طافي) وسجل التعديلات وعداد التحميلات"
+                                    ],
+                        "notesEn":  [
+                                        "Display both Temperature (°C) and Usage (%) together for both CPU \u0026 GPU on the Home page",
+                                        "Simplified Arabic \u0026 English UI labels to natural gamer terminology",
+                                        "Upgraded live presence tracking (online/offline), activity log, and download analytics"
+                                    ]
+                    },
                     {
                         "version":  "10.8.0",
                         "notesAr":  [
