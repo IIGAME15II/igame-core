@@ -1,13 +1,27 @@
 {
-    "version":  "10.8.4",
-    "minEngineVersion":  "10.8.4",
-    "releasedAt":  "2026-12-12T22:34:21Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.4/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.4/IGAME_Core_Setup.exe",
-    "changelog":  "• تفعيل الربط السحابي السريع لاستقبال تقييمات واقتراحات المستخدمين\n• تحسينات في الاستقرار وسرعة استجابة الواجهة ومراقبة الحرارة",
-    "notes":  "• تفعيل الربط السحابي السريع لاستقبال تقييمات واقتراحات المستخدمين\n• تحسينات في الاستقرار وسرعة استجابة الواجهة ومراقبة الحرارة",
-    "notesEn":  "IGAME Core v10.8.4: Cloud feedback delivery and stability improvements.",
+    "version":  "10.8.5",
+    "minEngineVersion":  "10.8.5",
+    "releasedAt":  "2026-12-13T01:27:44Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.5/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.5/IGAME_Core_Setup.exe",
+    "changelog":  "• فحص وإصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100%\n• إصلاح قراءة حالة تعديل منافذ USB (t10) وتعديل GameInputSvc (t12) على ويندوز 10 و11\n• دعم قراءة ويندوز العربي في تعديلات مؤقت الجهاز (t01 و t02) واسترجاع كامل لزر (استرجاع الكل)",
+    "notes":  "• فحص وإصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100%\n• إصلاح قراءة حالة تعديل منافذ USB (t10) وتعديل GameInputSvc (t12) على ويندوز 10 و11\n• دعم قراءة ويندوز العربي في تعديلات مؤقت الجهاز (t01 و t02) واسترجاع كامل لزر (استرجاع الكل)",
+    "notesEn":  "IGAME Core v10.8.5: Full 62-tweak Apply \u0026 Revert verification and fixes.",
     "history":  [
+                    {
+                        "version":  "10.8.5",
+                        "notes":  "• فحص وإصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100%\n• إصلاح قراءة حالة تعديل منافذ USB (t10) وتعديل GameInputSvc (t12) على ويندوز 10 و11\n• دعم قراءة ويندوز العربي في تعديلات مؤقت الجهاز (t01 و t02) واسترجاع كامل لزر (استرجاع الكل)",
+                        "notesAr":  [
+                                        "• فحص وإصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100%",
+                                        "• إصلاح قراءة حالة تعديل منافذ USB (t10) وتعديل GameInputSvc (t12) على ويندوز 10 و11",
+                                        "• دعم قراءة ويندوز العربي في تعديلات مؤقت الجهاز (t01 و t02) واسترجاع كامل لزر (استرجاع الكل)"
+                                    ],
+                        "notesEn":  [
+                                        "Full audit \u0026 fix of all 62 tweaks for 100% accurate Apply and Revert",
+                                        "Fixed USB power status check (t10) and missing-service handling (t12)",
+                                        "Added Arabic Windows bcdedit parsing (t01/t02) and complete Revert All"
+                                    ]
+                    },
                     {
                         "version":  "10.8.4",
                         "notes":  "• تفعيل الربط السحابي السريع لاستقبال تقييمات واقتراحات المستخدمين\n• تحسينات في الاستقرار وسرعة استجابة الواجهة ومراقبة الحرارة",
