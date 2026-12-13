@@ -1,13 +1,27 @@
 {
-    "version":  "10.8.6",
-    "minEngineVersion":  "10.8.6",
-    "releasedAt":  "2026-12-13T02:35:34Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.6/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.6/IGAME_Core_Setup.exe",
-    "changelog":  "• فتح جميع التويكات والمميزات مجاناً للجميع بالكامل (إصلاح فوري لقفل الاشتراك)",
-    "notes":  "• فتح جميع التويكات والمميزات مجاناً للجميع بالكامل (إصلاح فوري لقفل الاشتراك)",
-    "notesEn":  "IGAME Core v10.8.6: All features 100% unlocked for everyone.",
+    "version":  "10.8.7",
+    "minEngineVersion":  "10.8.7",
+    "releasedAt":  "2026-12-13T07:15:03Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.7/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.7/IGAME_Core_Setup.exe",
+    "changelog":  "• دعم شامل لجميع أنواع الأيادي في فحص اليد: PS5 DualSense و PS4 DualShock و Xbox و Switch وأي يد USB أو بلوتوث بدون الحاجة لـ DS4Windows\n• دعم شامل لجميع أنواع الماوسات في فحص التردد (سلكي / لاسلكي / بلوتوث / حتى 8000Hz)\n• تشغيل تلقائي للفحص فور تحريك اليد أو الضغط على أي زر مع عرض اسم اليد المتصلة",
+    "notes":  "• دعم شامل لجميع أنواع الأيادي في فحص اليد: PS5 DualSense و PS4 DualShock و Xbox و Switch وأي يد USB أو بلوتوث بدون الحاجة لـ DS4Windows\n• دعم شامل لجميع أنواع الماوسات في فحص التردد (سلكي / لاسلكي / بلوتوث / حتى 8000Hz)\n• تشغيل تلقائي للفحص فور تحريك اليد أو الضغط على أي زر مع عرض اسم اليد المتصلة",
+    "notesEn":  "IGAME Core v10.8.7: Universal controller (PS5/PS4/Xbox/Switch/USB/BT) \u0026 mouse test support.",
     "history":  [
+                    {
+                        "version":  "10.8.7",
+                        "notes":  "• دعم شامل لجميع أنواع الأيادي في فحص اليد: PS5 DualSense و PS4 DualShock و Xbox و Switch وأي يد USB أو بلوتوث بدون الحاجة لـ DS4Windows\n• دعم شامل لجميع أنواع الماوسات في فحص التردد (سلكي / لاسلكي / بلوتوث / حتى 8000Hz)\n• تشغيل تلقائي للفحص فور تحريك اليد أو الضغط على أي زر مع عرض اسم اليد المتصلة",
+                        "notesAr":  [
+                                        "• دعم شامل لجميع أنواع الأيادي في فحص اليد: PS5 DualSense و PS4 DualShock و Xbox و Switch وأي يد USB أو بلوتوث بدون الحاجة لـ DS4Windows",
+                                        "• دعم شامل لجميع أنواع الماوسات في فحص التردد (سلكي / لاسلكي / بلوتوث / حتى 8000Hz)",
+                                        "• تشغيل تلقائي للفحص فور تحريك اليد أو الضغط على أي زر مع عرض اسم اليد المتصلة"
+                                    ],
+                        "notesEn":  [
+                                        "Full universal controller support: PS5 DualSense, PS4 DualShock 4, Xbox, Switch \u0026 any USB/BT gamepad without DS4Windows",
+                                        "Universal mouse polling fallback for all wired/wireless/BT mice up to 8000Hz",
+                                        "Auto-detects controller on button press and displays live controller name"
+                                    ]
+                    },
                     {
                         "version":  "10.8.6",
                         "notes":  "• فتح جميع التويكات والمميزات مجاناً للجميع بالكامل (إصلاح فوري لقفل الاشتراك)",
