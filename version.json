@@ -1,13 +1,25 @@
 {
-    "version":  "10.8.7",
-    "minEngineVersion":  "10.8.7",
-    "releasedAt":  "2026-12-13T07:15:03Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.7/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.7/IGAME_Core_Setup.exe",
-    "changelog":  "• دعم شامل لجميع أنواع الأيادي في فحص اليد: PS5 DualSense و PS4 DualShock و Xbox و Switch وأي يد USB أو بلوتوث بدون الحاجة لـ DS4Windows\n• دعم شامل لجميع أنواع الماوسات في فحص التردد (سلكي / لاسلكي / بلوتوث / حتى 8000Hz)\n• تشغيل تلقائي للفحص فور تحريك اليد أو الضغط على أي زر مع عرض اسم اليد المتصلة",
-    "notes":  "• دعم شامل لجميع أنواع الأيادي في فحص اليد: PS5 DualSense و PS4 DualShock و Xbox و Switch وأي يد USB أو بلوتوث بدون الحاجة لـ DS4Windows\n• دعم شامل لجميع أنواع الماوسات في فحص التردد (سلكي / لاسلكي / بلوتوث / حتى 8000Hz)\n• تشغيل تلقائي للفحص فور تحريك اليد أو الضغط على أي زر مع عرض اسم اليد المتصلة",
-    "notesEn":  "IGAME Core v10.8.7: Universal controller (PS5/PS4/Xbox/Switch/USB/BT) \u0026 mouse test support.",
+    "version":  "10.8.8",
+    "minEngineVersion":  "10.8.8",
+    "releasedAt":  "2026-12-13T07:26:31Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.8/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.8/IGAME_Core_Setup.exe",
+    "changelog":  "• إضافة قراءة Windows WinMM Joystick المباشرة (منافذ 0-15) داخل المحرك لدعم أيادي GameSir Tegenaria Lite و PS5 و PS4 و Switch بأي وضع (XInput / D-Input / Switch HID) تلقائياً\n• إصلاح عرض الرسم البياني ونسبة الدوران 360° (Circularity) للأيادي غير XInput",
+    "notes":  "• إضافة قراءة Windows WinMM Joystick المباشرة (منافذ 0-15) داخل المحرك لدعم أيادي GameSir Tegenaria Lite و PS5 و PS4 و Switch بأي وضع (XInput / D-Input / Switch HID) تلقائياً\n• إصلاح عرض الرسم البياني ونسبة الدوران 360° (Circularity) للأيادي غير XInput",
+    "notesEn":  "IGAME Core v10.8.8: Native WinMM + XInput + Web Gamepad triple-layer controller detection.",
     "history":  [
+                    {
+                        "version":  "10.8.8",
+                        "notes":  "• إضافة قراءة Windows WinMM Joystick المباشرة (منافذ 0-15) داخل المحرك لدعم أيادي GameSir Tegenaria Lite و PS5 و PS4 و Switch بأي وضع (XInput / D-Input / Switch HID) تلقائياً\n• إصلاح عرض الرسم البياني ونسبة الدوران 360° (Circularity) للأيادي غير XInput",
+                        "notesAr":  [
+                                        "• إضافة قراءة Windows WinMM Joystick المباشرة (منافذ 0-15) داخل المحرك لدعم أيادي GameSir Tegenaria Lite و PS5 و PS4 و Switch بأي وضع (XInput / D-Input / Switch HID) تلقائياً",
+                                        "• إصلاح عرض الرسم البياني ونسبة الدوران 360° (Circularity) للأيادي غير XInput"
+                                    ],
+                        "notesEn":  [
+                                        "Added native Windows WinMM Joystick (slots 0-15) detection for GameSir Tegenaria Lite, PS5, PS4, Switch \u0026 all D-Input/HID controllers",
+                                        "Fixed polling graph \u0026 360 circularity mapping for non-XInput controllers"
+                                    ]
+                    },
                     {
                         "version":  "10.8.7",
                         "notes":  "• دعم شامل لجميع أنواع الأيادي في فحص اليد: PS5 DualSense و PS4 DualShock و Xbox و Switch وأي يد USB أو بلوتوث بدون الحاجة لـ DS4Windows\n• دعم شامل لجميع أنواع الماوسات في فحص التردد (سلكي / لاسلكي / بلوتوث / حتى 8000Hz)\n• تشغيل تلقائي للفحص فور تحريك اليد أو الضغط على أي زر مع عرض اسم اليد المتصلة",
