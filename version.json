@@ -1,13 +1,27 @@
 {
-    "version":  "10.8.8",
-    "minEngineVersion":  "10.8.8",
-    "releasedAt":  "2026-12-13T07:26:31Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.8/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.8/IGAME_Core_Setup.exe",
-    "changelog":  "• إضافة قراءة Windows WinMM Joystick المباشرة (منافذ 0-15) داخل المحرك لدعم أيادي GameSir Tegenaria Lite و PS5 و PS4 و Switch بأي وضع (XInput / D-Input / Switch HID) تلقائياً\n• إصلاح عرض الرسم البياني ونسبة الدوران 360° (Circularity) للأيادي غير XInput",
-    "notes":  "• إضافة قراءة Windows WinMM Joystick المباشرة (منافذ 0-15) داخل المحرك لدعم أيادي GameSir Tegenaria Lite و PS5 و PS4 و Switch بأي وضع (XInput / D-Input / Switch HID) تلقائياً\n• إصلاح عرض الرسم البياني ونسبة الدوران 360° (Circularity) للأيادي غير XInput",
-    "notesEn":  "IGAME Core v10.8.8: Native WinMM + XInput + Web Gamepad triple-layer controller detection.",
+    "version":  "10.8.9",
+    "minEngineVersion":  "10.8.9",
+    "releasedAt":  "2026-12-14T18:57:42Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.9/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.9/IGAME_Core_Setup.exe",
+    "changelog":  "• إصلاح نظام تفعيل واسترجاع جميع التعديلات: حفظ القيمة الأصلية لكل إعداد قبل التطبيق واستعادتها بالكامل عند الإلغاء\n• إصلاح أولوية csrss (t09) وتصحيح فحوصات t07 وc11 وs12\n• تحسين استرجاع إعدادات الطاقة والـ BCD وتسريع الماوس وخدمات النظام",
+    "notes":  "• إصلاح نظام تفعيل واسترجاع جميع التعديلات: حفظ القيمة الأصلية لكل إعداد قبل التطبيق واستعادتها بالكامل عند الإلغاء\n• إصلاح أولوية csrss (t09) وتصحيح فحوصات t07 وc11 وs12\n• تحسين استرجاع إعدادات الطاقة والـ BCD وتسريع الماوس وخدمات النظام",
+    "notesEn":  "Fixed apply/revert for all tweaks: original settings are snapshotted before apply and restored exactly on revert\nFixed csrss priority (t09) and corrected checks for t07, c11 and s12\nImproved revert handling for power plans, BCD, mouse acceleration and system services",
     "history":  [
+                    {
+                        "version":  "10.8.9",
+                        "notes":  "• إصلاح نظام تفعيل واسترجاع جميع التعديلات: حفظ القيمة الأصلية لكل إعداد قبل التطبيق واستعادتها بالكامل عند الإلغاء\n• إصلاح أولوية csrss (t09) وتصحيح فحوصات t07 وc11 وs12\n• تحسين استرجاع إعدادات الطاقة والـ BCD وتسريع الماوس وخدمات النظام",
+                        "notesAr":  [
+                                        "• إصلاح نظام تفعيل واسترجاع جميع التعديلات: حفظ القيمة الأصلية لكل إعداد قبل التطبيق واستعادتها بالكامل عند الإلغاء",
+                                        "• إصلاح أولوية csrss (t09) وتصحيح فحوصات t07 وc11 وs12",
+                                        "• تحسين استرجاع إعدادات الطاقة والـ BCD وتسريع الماوس وخدمات النظام"
+                                    ],
+                        "notesEn":  [
+                                        "Fixed apply/revert for all tweaks: original settings are snapshotted before apply and restored exactly on revert",
+                                        "Fixed csrss priority (t09) and corrected checks for t07, c11 and s12",
+                                        "Improved revert handling for power plans, BCD, mouse acceleration and system services"
+                                    ]
+                    },
                     {
                         "version":  "10.8.8",
                         "notes":  "• إضافة قراءة Windows WinMM Joystick المباشرة (منافذ 0-15) داخل المحرك لدعم أيادي GameSir Tegenaria Lite و PS5 و PS4 و Switch بأي وضع (XInput / D-Input / Switch HID) تلقائياً\n• إصلاح عرض الرسم البياني ونسبة الدوران 360° (Circularity) للأيادي غير XInput",
