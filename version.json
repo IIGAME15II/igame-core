@@ -1,13 +1,28 @@
 {
-    "version":  "10.8.9",
-    "minEngineVersion":  "10.8.9",
-    "releasedAt":  "2026-12-14T18:57:42Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.9/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.8.9/IGAME_Core_Setup.exe",
-    "changelog":  "• إصلاح نظام تفعيل واسترجاع جميع التعديلات: حفظ القيمة الأصلية لكل إعداد قبل التطبيق واستعادتها بالكامل عند الإلغاء\n• إصلاح أولوية csrss (t09) وتصحيح فحوصات t07 وc11 وs12\n• تحسين استرجاع إعدادات الطاقة والـ BCD وتسريع الماوس وخدمات النظام",
-    "notes":  "• إصلاح نظام تفعيل واسترجاع جميع التعديلات: حفظ القيمة الأصلية لكل إعداد قبل التطبيق واستعادتها بالكامل عند الإلغاء\n• إصلاح أولوية csrss (t09) وتصحيح فحوصات t07 وc11 وs12\n• تحسين استرجاع إعدادات الطاقة والـ BCD وتسريع الماوس وخدمات النظام",
-    "notesEn":  "Fixed apply/revert for all tweaks: original settings are snapshotted before apply and restored exactly on revert\nFixed csrss priority (t09) and corrected checks for t07, c11 and s12\nImproved revert handling for power plans, BCD, mouse acceleration and system services",
+    "version":  "10.9.0",
+    "minEngineVersion":  "10.9.0",
+    "releasedAt":  "2026-12-14T22:20:42Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.9.0/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.9.0/IGAME_Core_Setup.exe",
+    "changelog":  "• إصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100% على جميع أجهزة ويندوز 10 و11 (Intel / AMD / NVIDIA)\n• إصلاح تعديلات الطاقة والـ powercfg (c02, c03, h02, c11, t05) وتعديلات الشبكة (n01, n06-n12) على كروت الشبكة الفعلية فقط\n• إصلاح تعديلات الخدمات والمهام المجدولة (s12, s16, s17, t12) وإصلاح حفظ واسترجاع إعدادات OBS لأي مسار وكرت\n• تحسين وضوح رسائل الخطأ عند عدم دعم ميزة معينة في العتاد بدل الإيهام بالتفعيل",
+    "notes":  "• إصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100% على جميع أجهزة ويندوز 10 و11 (Intel / AMD / NVIDIA)\n• إصلاح تعديلات الطاقة والـ powercfg (c02, c03, h02, c11, t05) وتعديلات الشبكة (n01, n06-n12) على كروت الشبكة الفعلية فقط\n• إصلاح تعديلات الخدمات والمهام المجدولة (s12, s16, s17, t12) وإصلاح حفظ واسترجاع إعدادات OBS لأي مسار وكرت\n• تحسين وضوح رسائل الخطأ عند عدم دعم ميزة معينة في العتاد بدل الإيهام بالتفعيل",
+    "notesEn":  "IGAME Core v10.9.0: Full tweak reliability \u0026 100% clean Revert across all hardware.",
     "history":  [
+                    {
+                        "version":  "10.9.0",
+                        "notes":  "• إصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100% على جميع أجهزة ويندوز 10 و11 (Intel / AMD / NVIDIA)\n• إصلاح تعديلات الطاقة والـ powercfg (c02, c03, h02, c11, t05) وتعديلات الشبكة (n01, n06-n12) على كروت الشبكة الفعلية فقط\n• إصلاح تعديلات الخدمات والمهام المجدولة (s12, s16, s17, t12) وإصلاح حفظ واسترجاع إعدادات OBS لأي مسار وكرت\n• تحسين وضوح رسائل الخطأ عند عدم دعم ميزة معينة في العتاد بدل الإيهام بالتفعيل",
+                        "notesAr":  [
+                                        "• إصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100% على جميع أجهزة ويندوز 10 و11 (Intel / AMD / NVIDIA)",
+                                        "• إصلاح تعديلات الطاقة والـ powercfg (c02, c03, h02, c11, t05) وتعديلات الشبكة (n01, n06-n12) على كروت الشبكة الفعلية فقط",
+                                        "• إصلاح تعديلات الخدمات والمهام المجدولة (s12, s16, s17, t12) وإصلاح حفظ واسترجاع إعدادات OBS لأي مسار وكرت",
+                                        "• تحسين وضوح رسائل الخطأ عند عدم دعم ميزة معينة في العتاد بدل الإيهام بالتفعيل"
+                                    ],
+                        "notesEn":  [
+                                        "Comprehensive fix of all tweaks for 100% reliable Apply \u0026 Revert on any Windows 10/11 PC (Intel/AMD/NVIDIA)",
+                                        "Fixed powercfg range parsing (c03/h02/c11), Ultimate plan switching (c02), and physical NIC filtering (n01/n06-n12)",
+                                        "Fixed scheduled tasks (s12), service checks/reverts (s16/s17/t12), and universal OBS path/encoder detection"
+                                    ]
+                    },
                     {
                         "version":  "10.8.9",
                         "notes":  "• إصلاح نظام تفعيل واسترجاع جميع التعديلات: حفظ القيمة الأصلية لكل إعداد قبل التطبيق واستعادتها بالكامل عند الإلغاء\n• إصلاح أولوية csrss (t09) وتصحيح فحوصات t07 وc11 وs12\n• تحسين استرجاع إعدادات الطاقة والـ BCD وتسريع الماوس وخدمات النظام",
