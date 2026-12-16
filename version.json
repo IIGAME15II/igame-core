@@ -1,13 +1,22 @@
 {
-    "version":  "10.9.0",
+    "version":  "10.9.1",
     "minEngineVersion":  "10.9.0",
     "releasedAt":  "2026-12-14T22:20:42Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.9.0/IGAME_Core_Setup.exe",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.9.1/IGAME_Core_Setup.exe",
     "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v10.9.0/IGAME_Core_Setup.exe",
     "changelog":  "• إصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100% على جميع أجهزة ويندوز 10 و11 (Intel / AMD / NVIDIA)\n• إصلاح تعديلات الطاقة والـ powercfg (c02, c03, h02, c11, t05) وتعديلات الشبكة (n01, n06-n12) على كروت الشبكة الفعلية فقط\n• إصلاح تعديلات الخدمات والمهام المجدولة (s12, s16, s17, t12) وإصلاح حفظ واسترجاع إعدادات OBS لأي مسار وكرت\n• تحسين وضوح رسائل الخطأ عند عدم دعم ميزة معينة في العتاد بدل الإيهام بالتفعيل",
     "notes":  "• إصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100% على جميع أجهزة ويندوز 10 و11 (Intel / AMD / NVIDIA)\n• إصلاح تعديلات الطاقة والـ powercfg (c02, c03, h02, c11, t05) وتعديلات الشبكة (n01, n06-n12) على كروت الشبكة الفعلية فقط\n• إصلاح تعديلات الخدمات والمهام المجدولة (s12, s16, s17, t12) وإصلاح حفظ واسترجاع إعدادات OBS لأي مسار وكرت\n• تحسين وضوح رسائل الخطأ عند عدم دعم ميزة معينة في العتاد بدل الإيهام بالتفعيل",
     "notesEn":  "IGAME Core v10.9.0: Full tweak reliability \u0026 100% clean Revert across all hardware.",
     "history":  [
+                    {
+                        "version":  "10.9.1",
+                        "notes":  [
+                                      "Added Instant Clip Recorder (OBS Replay Buffer) inside the OBS tab with duration, quality, hotkey, and 1-click clips folder"
+                                  ],
+                        "notesAr":  [
+                                        "إضافة مسجّل اللقطات السهل (OBS Replay Buffer) داخل تبويب OBS مع اختيار المدة والجودة واختصار الحفظ وفتح مجلد اللقطات بضغطة زر"
+                                    ]
+                    },
                     {
                         "version":  "10.9.0",
                         "notes":  "• إصلاح شامل لجميع التويكات لضمان التفعيل والاسترجاع (Revert) بنسبة 100% على جميع أجهزة ويندوز 10 و11 (Intel / AMD / NVIDIA)\n• إصلاح تعديلات الطاقة والـ powercfg (c02, c03, h02, c11, t05) وتعديلات الشبكة (n01, n06-n12) على كروت الشبكة الفعلية فقط\n• إصلاح تعديلات الخدمات والمهام المجدولة (s12, s16, s17, t12) وإصلاح حفظ واسترجاع إعدادات OBS لأي مسار وكرت\n• تحسين وضوح رسائل الخطأ عند عدم دعم ميزة معينة في العتاد بدل الإيهام بالتفعيل",
