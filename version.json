@@ -1,13 +1,35 @@
 {
-    "version":  "11.0.0",
-    "minEngineVersion":  "11.0.0",
-    "releasedAt":  "2026-12-19T06:33:05Z",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v11.0.0/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v11.0.0/IGAME_Core_Setup.exe",
-    "changelog":  "• إطلاق نظام الاشتراكات الكامل: باقة PRO (10 ريال / 30 يوم) وباقة ELITE مع Early Access (20 ريال / 30 يوم)\n• إضافة تبويب (الاشتراكات) مع مقارنة واضحة لكل باقة والدفع اليدوي (تحويل بنكي أو STC Pay) عبر @IGAME15I في X\n• إضافة تجربة مجانية 24 ساعة تلقائية (مرة واحدة لكل جهاز) + تجربة لفحص الماوس واليد (2×20 ثانية) والفحص الدقيق للديلي (مرة واحدة)\n• إقفال واسترجاع التعديلات المدفوعة تلقائياً لغير المشتركين مع إبقاء التعديلات والإصلاحات المجانية متاحة\n• إصلاح فحص سرعة النت (التحميل والرفع) وحل خطأ 403 ومشكلة 0 Mbps مع عداد وشريط تقدم حي\n• إصلاح زر (إصلاح) بعد الفحص الدقيق للديلي ورفع دقة مؤقت النظام فوراً إلى 0.5 ms\n• اعتماد أيقونة سطح المكتب كشعار داخل البرنامج وتبسيط المسميات وإضافة مسجّل اللقطات المدمج",
-    "notes":  "• إطلاق نظام الاشتراكات الكامل: باقة PRO (10 ريال / 30 يوم) وباقة ELITE مع Early Access (20 ريال / 30 يوم)\n• إضافة تبويب (الاشتراكات) مع مقارنة واضحة لكل باقة والدفع اليدوي (تحويل بنكي أو STC Pay) عبر @IGAME15I في X\n• إضافة تجربة مجانية 24 ساعة تلقائية (مرة واحدة لكل جهاز) + تجربة لفحص الماوس واليد (2×20 ثانية) والفحص الدقيق للديلي (مرة واحدة)\n• إقفال واسترجاع التعديلات المدفوعة تلقائياً لغير المشتركين مع إبقاء التعديلات والإصلاحات المجانية متاحة\n• إصلاح فحص سرعة النت (التحميل والرفع) وحل خطأ 403 ومشكلة 0 Mbps مع عداد وشريط تقدم حي\n• إصلاح زر (إصلاح) بعد الفحص الدقيق للديلي ورفع دقة مؤقت النظام فوراً إلى 0.5 ms\n• اعتماد أيقونة سطح المكتب كشعار داخل البرنامج وتبسيط المسميات وإضافة مسجّل اللقطات المدمج",
-    "notesEn":  "IGAME Core v11.0.0: Subscriptions (PRO/ELITE), 24h trial, accurate live Bufferbloat test, instant Deep Lag Fix \u0026 built-in clip recorder.",
+    "version":  "11.1.0",
+    "minEngineVersion":  "11.1.0",
+    "releasedAt":  "2026-12-20T05:07:55Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v11.1.0/IGAME_Core_Setup.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-neon/releases/download/v11.1.0/IGAME_Core_Setup.exe",
+    "changelog":  "• إضافة ميزة مراقبة اللعبة تلقائياً (الوضع التلقائي للألعاب) لباقة ELITE حالياً (وتصل لـ PRO بعد أسبوعين)\n• إضافة حارس تحديثات ويندوز وتعريف كرت الشاشة لتنبيهك وإرجاع أي تعديلات تأثرت بضغطة زر\n• إضافة 15 تعديل AMD Adrenalin و 10 تعديلات Intel Arc/Iris مع استرجاع 100% وإيقاف كامل لـ G-Sync و FreeSync و V-Sync\n• إضافة بث وتسجيل Intel QuickSync (obs_qsv11_v2) في OBS بجانب NVENC و AMF\n• إضافة أيقونات NVIDIA و AMD و intel بجانب كل تويك + أيقونات لكل أقسام إعدادات النظام\n• تنظيف تبويب إعدادات الألعاب ليعرض شريط الضبط التلقائي المناسب لكرتك فقط\n• تفعيل قفل التحديث الإجباري لضمان بقاء الجميع على أحدث إصدار",
+    "notes":  "• إضافة ميزة مراقبة اللعبة تلقائياً (الوضع التلقائي للألعاب) لباقة ELITE حالياً (وتصل لـ PRO بعد أسبوعين)\n• إضافة حارس تحديثات ويندوز وتعريف كرت الشاشة لتنبيهك وإرجاع أي تعديلات تأثرت بضغطة زر\n• إضافة 15 تعديل AMD Adrenalin و 10 تعديلات Intel Arc/Iris مع استرجاع 100% وإيقاف كامل لـ G-Sync و FreeSync و V-Sync\n• إضافة بث وتسجيل Intel QuickSync (obs_qsv11_v2) في OBS بجانب NVENC و AMF\n• إضافة أيقونات NVIDIA و AMD و intel بجانب كل تويك + أيقونات لكل أقسام إعدادات النظام\n• تنظيف تبويب إعدادات الألعاب ليعرض شريط الضبط التلقائي المناسب لكرتك فقط\n• تفعيل قفل التحديث الإجباري لضمان بقاء الجميع على أحدث إصدار",
+    "notesEn":  "IGAME Core v11.1.0: Auto Game Mode (ELITE), Update Guard, AMD (15) \u0026 Intel (10) GPU suites, vendor \u0026 category icons, and mandatory updates.",
     "history":  [
+                    {
+                        "version":  "11.1.0",
+                        "notes":  "• إضافة ميزة مراقبة اللعبة تلقائياً (الوضع التلقائي للألعاب) لباقة ELITE حالياً (وتصل لـ PRO بعد أسبوعين)\n• إضافة حارس تحديثات ويندوز وتعريف كرت الشاشة لتنبيهك وإرجاع أي تعديلات تأثرت بضغطة زر\n• إضافة 15 تعديل AMD Adrenalin و 10 تعديلات Intel Arc/Iris مع استرجاع 100% وإيقاف كامل لـ G-Sync و FreeSync و V-Sync\n• إضافة بث وتسجيل Intel QuickSync (obs_qsv11_v2) في OBS بجانب NVENC و AMF\n• إضافة أيقونات NVIDIA و AMD و intel بجانب كل تويك + أيقونات لكل أقسام إعدادات النظام\n• تنظيف تبويب إعدادات الألعاب ليعرض شريط الضبط التلقائي المناسب لكرتك فقط\n• تفعيل قفل التحديث الإجباري لضمان بقاء الجميع على أحدث إصدار",
+                        "notesAr":  [
+                                        "• إضافة ميزة مراقبة اللعبة تلقائياً (الوضع التلقائي للألعاب) لباقة ELITE حالياً (وتصل لـ PRO بعد أسبوعين)",
+                                        "• إضافة حارس تحديثات ويندوز وتعريف كرت الشاشة لتنبيهك وإرجاع أي تعديلات تأثرت بضغطة زر",
+                                        "• إضافة 15 تعديل AMD Adrenalin و 10 تعديلات Intel Arc/Iris مع استرجاع 100% وإيقاف كامل لـ G-Sync و FreeSync و V-Sync",
+                                        "• إضافة بث وتسجيل Intel QuickSync (obs_qsv11_v2) في OBS بجانب NVENC و AMF",
+                                        "• إضافة أيقونات NVIDIA و AMD و intel بجانب كل تويك + أيقونات لكل أقسام إعدادات النظام",
+                                        "• تنظيف تبويب إعدادات الألعاب ليعرض شريط الضبط التلقائي المناسب لكرتك فقط",
+                                        "• تفعيل قفل التحديث الإجباري لضمان بقاء الجميع على أحدث إصدار"
+                                    ],
+                        "notesEn":  [
+                                        "Added Auto Game Mode (Game Watcher) exclusively for ELITE first (PRO in 2 weeks)",
+                                        "Added Windows \u0026 GPU Driver Update Guard with 1-click reapply of reverted tweaks",
+                                        "Added 15 reversible AMD Adrenalin tweaks and 10 Intel Arc/Iris tweaks with G-Sync/FreeSync/V-Sync strictly OFF",
+                                        "Added Intel QuickSync (obs_qsv11_v2) hardware encoding in OBS alongside NVENC \u0026 AMF",
+                                        "Added crisp NVIDIA, AMD, and Intel icons beside every tweak plus icons for System category tabs",
+                                        "Cleaned up Games tab to display a sleek 1-click auto-optimizer matched to your detected GPU vendor",
+                                        "Enabled mandatory update prompt so everyone stays on the latest release"
+                                    ]
+                    },
                     {
                         "version":  "11.0.0",
                         "notes":  "• إطلاق نظام الاشتراكات الكامل: باقة PRO (10 ريال / 30 يوم) وباقة ELITE مع Early Access (20 ريال / 30 يوم)\n• إضافة تبويب (الاشتراكات) مع مقارنة واضحة لكل باقة والدفع اليدوي (تحويل بنكي أو STC Pay) عبر @IGAME15I في X\n• إضافة تجربة مجانية 24 ساعة تلقائية (مرة واحدة لكل جهاز) + تجربة لفحص الماوس واليد (2×20 ثانية) والفحص الدقيق للديلي (مرة واحدة)\n• إقفال واسترجاع التعديلات المدفوعة تلقائياً لغير المشتركين مع إبقاء التعديلات والإصلاحات المجانية متاحة\n• إصلاح فحص سرعة النت (التحميل والرفع) وحل خطأ 403 ومشكلة 0 Mbps مع عداد وشريط تقدم حي\n• إصلاح زر (إصلاح) بعد الفحص الدقيق للديلي ورفع دقة مؤقت النظام فوراً إلى 0.5 ms\n• اعتماد أيقونة سطح المكتب كشعار داخل البرنامج وتبسيط المسميات وإضافة مسجّل اللقطات المدمج",
@@ -204,6 +226,6 @@
                         "notes":  "• تقسيم التعديلات الخاصة إلى 5 أقسام واضحة حسب الغرض\n• بروفايلات NVIDIA Inspector مخصصة لكل لعبة على حدة\n• مركز بث OBS الذكي بأفضل إعدادات حسب جهازك + 8 وزنيات لمنع الثقل وتأخير الاستجابة"
                     }
                 ],
-    "setupSha256":  "86E3AFE220E8CFF5FD4F9C60E299610290FC3B7A07C64A36F86FC7074FAC5B93",
-    "exeSha256":  "0F1FF7D6727594D9F0AFDF4CE2131625E56767A0B8A0E58D34B399DDF000B94F"
+    "setupSha256":  "513480DC67D02355CB558BE2CC23E243A77784BCCD2525778E6900BDCFF33E5E",
+    "exeSha256":  "0E830353E58A78E39CA1204A5386E43F3578F3640162D3C06C55DB82A3E3D77A"
 }
