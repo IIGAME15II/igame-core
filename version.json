@@ -1,14 +1,44 @@
 {
-    "version":  "11.3.0",
-    "releasedAt":  "2026-12-25T09:21:52Z",
-    "exeSha256":  "029076166062F2EB00045ACE6029AE8C117CBD03619F773A57CAD778907A5092",
+    "version":  "11.3.1",
+    "minEngineVersion":  "11.3.1",
+    "mandatory":  false,
+    "releasedAt":  "2026-12-25T18:18:32Z",
+    "downloadUrl":  "https://github.com/IIGAME15II/igame-core/releases/download/v11.3.1/IGAME_Tweaks.exe",
+    "setupUrl":  "https://github.com/IIGAME15II/igame-core/releases/download/v11.3.1/IGAME_Core_Setup.exe",
     "uiPatchUrl":  "https://raw.githubusercontent.com/IIGAME15II/igame-core/main/ui_patch.zip",
-    "notesEn":  "What\u0027s New in v11.3.0\n• Added BIOS Settings section (ELITE Exclusive).\n• Added Startup Manager \u0026 Cache Cleaner (ELITE Exclusive).\n• Expanded App Booster to 14 apps (added Epic Games, Battle.net, EA App, Xbox, NVIDIA App, Firefox).\n• Reorganized Clip Recorder Studio into clean tabs with up to 4K support.\n• Expanded Game Profiles to 18 games.\n\nImprovements\n• Updated app icons and official brand logos.\n• Improved dropdown menus across the app.\n• Moved GPU suite to System Tweaks and merged Deep tweaks into Advanced.\n• Smoother live temperature and usage graph on Home.\n\nFixes\n• Fixed first-click tweak revert issue.",
-    "downloadUrl":  "https://github.com/IIGAME15II/igame-core/releases/download/v11.3.0/IGAME_Core_Setup.exe",
-    "setupUrl":  "https://github.com/IIGAME15II/igame-core/releases/download/v11.3.0/IGAME_Core_Setup.exe",
-    "minEngineVersion":  "11.2.0",
-    "notes":  "الجديد في التحديث v11.3.0\n• إضافة قسم إعدادات الـ BIOS (حصري لـ ELITE).\n• إضافة قسم بدء التشغيل وتنظيف الكاش (حصري لـ ELITE).\n• دعم 14 برنامجاً في قسم تخفيف البرامج (منها Epic Games وBattle.net وEA App وXbox وNVIDIA App وFirefox).\n• تطوير استوديو تسجيل اللقطات وتنظيم إعداداته في تبويبات جديدة مع دعم حتى 4K.\n• زيادة الألعاب المدعومة إلى 18 لعبة.\n\nالتحسينات\n• تحديث الأيقونات وشعارات البرامج بالكامل.\n• تحسين شكل القوائم المنسدلة داخل البرنامج.\n• نقل إعدادات كرت الشاشة إلى قسم تعديلات النظام ودمج التعديلات العميقة مع المتقدمة.\n• تحسين سلاسة عرض الحرارة والاستخدام في الصفحة الرئيسية.\n\nالإصلاحات\n• إصلاح مشكلة إيقاف واسترجاع بعض التعديلات من أول ضغطة.",
+    "exeSha256":  "D2E44A1850E50B87E1EC1F28E5B27FE10C6C576BA4C198BDACFD7FA2007992F4",
+    "setupSha256":  "341C2A7F9F88DD0A318B3BF6B25A3F16591A0EA5AA5677B2B7E516147713D6A0",
+    "sha256":  "341C2A7F9F88DD0A318B3BF6B25A3F16591A0EA5AA5677B2B7E516147713D6A0",
+    "changelog":  "تحديث إصلاحات v11.3.1\n\nالإصلاحات\n• إصلاح رسالة «شغّل البرنامج كمسؤول» الخاطئة عند استخدام «تصفير وتنظيف الشبكة بالكامل».\n\nالتحسينات\n• إضافة تعديل ضبط أنوية المعالج تلقائياً للعبة Warzone (RendererWorkerCount).\n• إضافة إرشادات حدود طاقة المعالج (PL1 / PL2) وتنبيه وضع Gear 2 لذواكر DDR5 في قسم الـ BIOS.\n• جعل إشعار التحديث اختيارياً (بدون إجبار).",
+    "notes":  "تحديث إصلاحات v11.3.1\n\nالإصلاحات\n• إصلاح رسالة «شغّل البرنامج كمسؤول» الخاطئة عند استخدام «تصفير وتنظيف الشبكة بالكامل».\n\nالتحسينات\n• إضافة تعديل ضبط أنوية المعالج تلقائياً للعبة Warzone (RendererWorkerCount).\n• إضافة إرشادات حدود طاقة المعالج (PL1 / PL2) وتنبيه وضع Gear 2 لذواكر DDR5 في قسم الـ BIOS.\n• جعل إشعار التحديث اختيارياً (بدون إجبار).",
+    "notesEn":  "Patch v11.3.1\n\nFixes\n• Fixed a false \"Run as Administrator\" error on Full Network Reset when Windows skips protected subkeys.\n\nImprovements\n• Added automatic Warzone RendererWorkerCount core-count tuner (c13).\n• Added CPU Power Limits (PL1 / PL2) and DDR5 Gear 2 guidance in BIOS Settings.\n• Update prompt is now optional (non-mandatory).",
     "history":  [
+                    {
+                        "version":  "11.3.1",
+                        "notes":  "تحديث إصلاحات v11.3.1\n\nالإصلاحات\n• إصلاح رسالة «شغّل البرنامج كمسؤول» الخاطئة عند استخدام «تصفير وتنظيف الشبكة بالكامل».\n\nالتحسينات\n• إضافة تعديل ضبط أنوية المعالج تلقائياً للعبة Warzone (RendererWorkerCount).\n• إضافة إرشادات حدود طاقة المعالج (PL1 / PL2) وتنبيه وضع Gear 2 لذواكر DDR5 في قسم الـ BIOS.\n• جعل إشعار التحديث اختيارياً (بدون إجبار).",
+                        "notesAr":  [
+                                        "تحديث إصلاحات v11.3.1",
+                                        "",
+                                        "الإصلاحات",
+                                        "• إصلاح رسالة «شغّل البرنامج كمسؤول» الخاطئة عند استخدام «تصفير وتنظيف الشبكة بالكامل».",
+                                        "",
+                                        "التحسينات",
+                                        "• إضافة تعديل ضبط أنوية المعالج تلقائياً للعبة Warzone (RendererWorkerCount).",
+                                        "• إضافة إرشادات حدود طاقة المعالج (PL1 / PL2) وتنبيه وضع Gear 2 لذواكر DDR5 في قسم الـ BIOS.",
+                                        "• جعل إشعار التحديث اختيارياً (بدون إجبار)."
+                                    ],
+                        "notesEn":  [
+                                        "Patch v11.3.1",
+                                        "",
+                                        "Fixes",
+                                        "• Fixed a false \"Run as Administrator\" error on Full Network Reset when Windows skips protected subkeys.",
+                                        "",
+                                        "Improvements",
+                                        "• Added automatic Warzone RendererWorkerCount core-count tuner (c13).",
+                                        "• Added CPU Power Limits (PL1 / PL2) and DDR5 Gear 2 guidance in BIOS Settings.",
+                                        "• Update prompt is now optional (non-mandatory)."
+                                    ]
+                    },
                     {
                         "notesEn":  [
                                         "What\u0027s New in v11.3.0\n• Added BIOS Settings section (ELITE Exclusive).\n• Added Startup Manager \u0026 Cache Cleaner (ELITE Exclusive).\n• Expanded App Booster to 14 apps (added Epic Games, Battle.net, EA App, Xbox, NVIDIA App, Firefox).\n• Reorganized Clip Recorder Studio into clean tabs with up to 4K support.\n• Expanded Game Profiles to 18 games.\n\nImprovements\n• Updated app icons and official brand logos.\n• Improved dropdown menus across the app.\n• Moved GPU suite to System Tweaks and merged Deep tweaks into Advanced.\n• Smoother live temperature and usage graph on Home.\n\nFixes\n• Fixed first-click tweak revert issue."
@@ -261,9 +291,5 @@
                         "version":  "10.7.0",
                         "notes":  "• تقسيم التعديلات الخاصة إلى 5 أقسام واضحة حسب الغرض\n• بروفايلات NVIDIA Inspector مخصصة لكل لعبة على حدة\n• مركز بث OBS الذكي بأفضل إعدادات حسب جهازك + 8 وزنيات لمنع الثقل وتأخير الاستجابة"
                     }
-                ],
-    "setupSha256":  "0F628DDDB06F8856FAB0872B871679F00ABEA027DCE3060A67A73A52F104DE7C",
-    "changelog":  "الجديد في التحديث v11.3.0\n• إضافة قسم إعدادات الـ BIOS (حصري لـ ELITE).\n• إضافة قسم بدء التشغيل وتنظيف الكاش (حصري لـ ELITE).\n• دعم 14 برنامجاً في قسم تخفيف البرامج (منها Epic Games وBattle.net وEA App وXbox وNVIDIA App وFirefox).\n• تطوير استوديو تسجيل اللقطات وتنظيم إعداداته في تبويبات جديدة مع دعم حتى 4K.\n• زيادة الألعاب المدعومة إلى 18 لعبة.\n\nالتحسينات\n• تحديث الأيقونات وشعارات البرامج بالكامل.\n• تحسين شكل القوائم المنسدلة داخل البرنامج.\n• نقل إعدادات كرت الشاشة إلى قسم تعديلات النظام ودمج التعديلات العميقة مع المتقدمة.\n• تحسين سلاسة عرض الحرارة والاستخدام في الصفحة الرئيسية.\n\nالإصلاحات\n• إصلاح مشكلة إيقاف واسترجاع بعض التعديلات من أول ضغطة.",
-    "sha256":  "0F628DDDB06F8856FAB0872B871679F00ABEA027DCE3060A67A73A52F104DE7C",
-    "mandatory":  false
+                ]
 }
