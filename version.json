@@ -8,7 +8,7 @@
     "uiPatchUrl":  "https://raw.githubusercontent.com/IIGAME15II/igame-core/main/ui_patch.zip",
     "exeSha256":  "D2E44A1850E50B87E1EC1F28E5B27FE10C6C576BA4C198BDACFD7FA2007992F4",
     "setupSha256":  "341C2A7F9F88DD0A318B3BF6B25A3F16591A0EA5AA5677B2B7E516147713D6A0",
-    "sha256":  "341C2A7F9F88DD0A318B3BF6B25A3F16591A0EA5AA5677B2B7E516147713D6A0",
+    "sha256":  "D2E44A1850E50B87E1EC1F28E5B27FE10C6C576BA4C198BDACFD7FA2007992F4",
     "changelog":  "تحديث إصلاحات v11.3.1\n\nالإصلاحات\n• إصلاح رسالة «شغّل البرنامج كمسؤول» الخاطئة عند استخدام «تصفير وتنظيف الشبكة بالكامل».\n\nالتحسينات\n• إضافة تعديل ضبط أنوية المعالج تلقائياً للعبة Warzone (RendererWorkerCount).\n• إضافة إرشادات حدود طاقة المعالج (PL1 / PL2) وتنبيه وضع Gear 2 لذواكر DDR5 في قسم الـ BIOS.\n• جعل إشعار التحديث اختيارياً (بدون إجبار).",
     "notes":  "تحديث إصلاحات v11.3.1\n\nالإصلاحات\n• إصلاح رسالة «شغّل البرنامج كمسؤول» الخاطئة عند استخدام «تصفير وتنظيف الشبكة بالكامل».\n\nالتحسينات\n• إضافة تعديل ضبط أنوية المعالج تلقائياً للعبة Warzone (RendererWorkerCount).\n• إضافة إرشادات حدود طاقة المعالج (PL1 / PL2) وتنبيه وضع Gear 2 لذواكر DDR5 في قسم الـ BIOS.\n• جعل إشعار التحديث اختيارياً (بدون إجبار).",
     "notesEn":  "Patch v11.3.1\n\nFixes\n• Fixed a false \"Run as Administrator\" error on Full Network Reset when Windows skips protected subkeys.\n\nImprovements\n• Added automatic Warzone RendererWorkerCount core-count tuner (c13).\n• Added CPU Power Limits (PL1 / PL2) and DDR5 Gear 2 guidance in BIOS Settings.\n• Update prompt is now optional (non-mandatory).",
